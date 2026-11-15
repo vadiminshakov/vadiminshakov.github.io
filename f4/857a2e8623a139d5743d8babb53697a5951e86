@@ -1,0 +1,14 @@
+index.html
+  h_786988a78af769 13,248,257-260,263-264,312-319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f4857a2e8623a139d5743d8babb53697a5951e86",
+  "prompts": {},
+  "humans": {
+    "h_786988a78af769": {
+      "author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
