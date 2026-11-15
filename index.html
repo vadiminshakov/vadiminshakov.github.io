@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=Silkscreen&display=swap"
         rel="stylesheet">
     <style>
         :root {
@@ -245,7 +245,7 @@
             margin: 0;
             display: flex;
             flex-wrap: wrap;
-            gap: 8px 24px;
+            gap: 12px 20px;
         }
 
         .company-links li {
@@ -254,10 +254,14 @@
 
         .company-links a {
             display: inline-block;
-            font-size: 14px;
-            font-weight: 500;
+            font-family: 'Silkscreen', 'JetBrains Mono', 'Courier New', monospace;
+            font-size: 17px;
+            font-weight: 660;
+            line-height: 1.4;
             color: var(--text-muted);
             padding: 6px 0;
+            text-decoration: none;
+            transition: color 0.2s ease;
         }
 
         .company-links a:hover,
@@ -304,6 +308,14 @@
             .projects a,
             .contributions li a {
                 font-size: 14px;
+            }
+
+            .company-links {
+                gap: 8px 16px;
+            }
+
+            .company-links a {
+                font-size: 16px;
             }
         }
     </style>
