@@ -269,6 +269,24 @@
             color: var(--accent);
         }
 
+        .worked-for {
+            position: relative;
+        }
+
+        .prompt-mark {
+            position: absolute;
+            right: calc(100% + 18px);
+            top: 50%;
+            transform: translateY(calc(-50% - 2px));
+            font-family: 'Silkscreen', 'JetBrains Mono', 'Courier New', monospace;
+            font-size: 30px;
+            font-weight: 400;
+            line-height: 1;
+            color: var(--text-muted);
+            pointer-events: none;
+            user-select: none;
+        }
+
         .archive-link {
             display: inline-block;
             margin-top: 16px;
@@ -289,6 +307,10 @@
 
             h2 {
                 font-size: 18px;
+            }
+
+            .prompt-mark {
+                display: none;
             }
         }
 
@@ -448,7 +470,7 @@
         </ul>
         <a class="archive-link" href="archive.html">All articles →</a>
 
-        <h2>Worked for</h2>
+        <h2 class="worked-for">Worked for<span class="prompt-mark" aria-hidden="true">&gt;</span></h2>
         <ul class="company-links">
             <li><a href="https://www.magnit.com/" target="_blank">magnit</a></li>
             <li><a href="https://sbermarket.ru/" target="_blank">sbermarket</a></li>
