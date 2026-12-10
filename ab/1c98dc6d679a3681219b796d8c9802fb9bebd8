@@ -1,0 +1,20 @@
+index.html
+  s_66f5dc719946d0::t_1ee5aae0e87c5a 402-405
+  s_66f5dc719946d0::t_431bd31fa493fd 401
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ab1c98dc6d679a3681219b796d8c9802fb9bebd8",
+  "prompts": {},
+  "sessions": {
+    "s_66f5dc719946d0": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d9e704166fferVE2TVJL6LqnV9",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      "human_author": "Vadim Inshakov <vadiminshakov@gmail.com>"
+    }
+  }
+}
